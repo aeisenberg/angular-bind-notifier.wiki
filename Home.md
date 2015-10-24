@@ -1,1 +1,1 @@
-Welcome to the angular-bind-notifier wiki!
+[Examples](https://github.com/kasperlewau/angular-bind-notifier/wiki/Examples)
