@@ -1,8 +1,4 @@
-# Example usage
-
 This page is here to serve as a reference of (some of) the different ways you can use the `bind-notifier` directive.
-
-> PR's accepted to add more. 
 
 ### Rendering text
 ```html
